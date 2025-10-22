@@ -49,6 +49,9 @@ public class ManageSettingController {
         checkAppPermission(appId);
         //1. 先根据 data 的 key 删除数据
         //2. 在根据 data 的 key 保存数据
+        if (data.isEmpty()) {
+            return ResultUtils.success();
+        }
         String table = "system_config";
         boolean existTableNameByAppId = appTableInfoService.existTableNameByAppId(appId, newTableName);
         if (existTableNameByAppId) {
