@@ -65,27 +65,35 @@ AipexBase 通过标准化的 AI 原生后端能力，让开发者**无需再关�
 
 **方式一：源码安装**
 
-配置要求
+1、配置要求
 - Java 1.8+
 - Node.js 18+
 - MySQL 8.0+ 
 
-克隆代码
+2、克隆代码
 ```bash
 git https://gitee.com/kuafuai/aipexbase.git
 cd aipexbase
 ```
 
-本地启动后端服务
-```bash
-cd backend
+3、将 sql 脚本导入本地 mysql 数据库 [SQL](./install/mysql/init.sql)
 
+
+
+4、修改数据库连接配置
+```bash
+cd backend/src/main/resources
+修改 application-mysql.yml 文件默认的 jdbc 配置
+```
+
+5、本地启动后端服务
+```bash
 mvn spring-boot:run
 
 服务启动在 http://localhost:8080
 ```
 
-本地启动管理后台（可选）
+6、本地启动管理后台（可选）
 ```bash
 cd frontend
 npm install
