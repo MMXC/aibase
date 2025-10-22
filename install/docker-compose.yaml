@@ -7,6 +7,7 @@ services:
       - DB_PASSWORD=coding123
       - DB_USERNAME=root
       - DB_DATABASE=aipexbase
+      - CHANNEL=docker
     expose:
       - "8080"  # 暴露 Java 应用的 8080 端口
     volumes: # 选择一个目录作为aipexbase 后端日志输出的路径
