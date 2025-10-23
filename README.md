@@ -7,7 +7,7 @@
   <a href="https://opensource.org/license/apache-2-0">
     <img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License">
   </a>
-  <a href="https://gitee.com/kuafuai/aipexbase">
+  <a href="https://gitcode.com/KauFuAI/aipexbase">
     <img src="https://img.shields.io/badge/version-1.0.0-brightgreen.svg" alt="Version">
   </a>
   <a href="https://spring.io/projects/spring-boot">
@@ -72,7 +72,7 @@ AipexBase 通过标准化的 AI 原生后端能力，让开发者**无需再关�
 
 2、克隆代码
 ```bash
-git https://gitee.com/kuafuai/aipexbase.git
+https://gitcode.com/KauFuAI/aipexbase.git
 cd aipexbase
 ```
 
