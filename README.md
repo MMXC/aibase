@@ -26,7 +26,7 @@
 </p> 
 
 <p align="center">
-<img src="docs/aipexbase.png">
+<img src="docs/aipexbase_gitcode.jpg">
 </p>
 
 ## 🚀 核心理念
